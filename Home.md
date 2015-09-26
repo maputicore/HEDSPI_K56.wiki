@@ -20,3 +20,6 @@
 * 会員情報変更
 * パスワードの変更
 * メールアドレスの変更
+
+# データベース定義
+[別ページ](https://github.com/maputicore/HEDSPI_K56/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E5%AE%9A%E7%BE%A9)
